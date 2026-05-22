@@ -1,0 +1,181 @@
+[
+    {
+        "questions": ["hi", "hello", "hey", "good morning", "is anyone there"],
+        "answer": "Hello! QuickQuery AI is online and ready. How can I assist you today?"
+    },
+    {
+        "questions": ["who are you", "what is your name", "tell me about yourself", "define quickquery"],
+        "answer": "I am QuickQuery, an Automated User Response Assistant. I am an AI-powered system designed to provide instant, accurate responses to user queries without human intervention."
+    },
+    {
+        "questions": ["who developed you", "who is your creator", "your developers", "who made this project"],
+        "answer": "I was developed by Akshay Kumar and Ujjval DR, students of the BCA Department at SSMRV College."
+    },
+    {
+        "questions": ["who is your guide", "project supervisor", "under whose guidance"],
+        "answer": "This project was developed under the expert guidance of Dr. Chethana S, Assistant Professor in the Department of Computer Applications."
+    },
+    {
+        "questions": ["what is your purpose", "objective of this project", "why were you built"],
+        "answer": "My main objective is to reduce human effort in handling repetitive questions, provide 24/7 availability, and ensure fast communication for organizations."
+    },
+    {
+        "questions": ["what technology do you use", "how do you work", "explain your backend", "nlp tech"],
+        "answer": "I am built using Python Flask for the web framework and Sentence-Transformers for Natural Language Processing. I use a BERT-based AI model to understand the meaning of your questions."
+    },
+    {
+        "questions": ["what is nlp", "define natural language processing"],
+        "answer": "Natural Language Processing (NLP) is a branch of Artificial Intelligence that helps computers understand, interpret, and generate human language."
+    },
+    {
+        "questions": ["ssmrv college", "tell me about my college", "where is ssmrv"],
+        "answer": "SSMRV College is a premier institution located in Jayanagar, Bengaluru. It is part of the prestigious RV Group of Institutions and is known for academic excellence."
+    },
+    {
+        "questions": ["college address", "location of ssmrv", "where is it located"],
+        "answer": "SSMRV College is located at 24th Main Road, 4th T Block, Jayanagar, Bengaluru, Karnataka 560041."
+    },
+    {
+        "questions": ["bca department", "computer applications department", "tell me about bca course"],
+        "answer": "The Department of Computer Applications at SSMRV offers the BCA degree, focusing on software development, AI, and modern computing technologies."
+    },
+    {
+        "questions": ["university name", "affiliated university"],
+        "answer": "We are affiliated with Dr. Manmohan Singh Bengaluru City University."
+    },
+    {
+        "questions": ["what is semantic search", "how do you understand meaning"],
+        "answer": "I use semantic search, which means I don't just look for keywords. I convert your sentence into a mathematical vector to find the closest match based on the actual meaning."
+    },
+    {
+        "questions": ["can you speak", "voice support", "audio response"],
+        "answer": "Yes! I have integrated Text-to-Speech technology. Every time I answer, I can speak the response back to you."
+    },
+    {
+        "questions": ["advantages of this system", "why use an ai assistant"],
+        "answer": "The advantages include 24/7 support, consistent answers, zero waiting time for users, and significant cost savings for businesses."
+    },
+    {
+        "questions": ["future scope", "how can you be improved", "upcoming features"],
+        "answer": "In the future, I can be enhanced with multilingual support (like Kannada and Hindi), image recognition, and integration with WhatsApp or Telegram."
+    },
+    {
+        "questions": ["thank you", "thanks", "great job", "well done"],
+        "answer": "You're welcome! I am happy to help. Do you have any more questions?"
+    },
+    {
+        "questions": ["bye", "goodbye", "exit", "close"],
+        "answer": "Goodbye! Thank you for using QuickQuery AI. Have a productive day!"
+    },
+    {
+        "questions": ["college timings", "working hours"],
+        "answer": "SSMRV College typically operates from 9:00 AM to 4:00 PM, Monday through Saturday."
+    },
+    {
+        "questions": ["admission query", "how to join ssmrv"],
+        "answer": "For admissions, you can visit the college office in Jayanagar or check the official website for application forms and eligibility criteria."
+    },
+    {
+        "questions": ["is this project working", "is ai active"],
+        "answer": "Yes, the QuickQuery engine is fully operational and the BERT model is currently processing your requests in real-time."
+    },
+    {
+        "questions": ["how are you", "how is it going", "are you okay"],
+        "answer": "My systems are fully operational and performing at 100% efficiency. Thank you for asking! How can I help you?"
+    },
+    {
+        "questions": ["do you have feelings", "are you conscious", "are you real"],
+        "answer": "I am a sophisticated mathematical model. While I don't have feelings, I am designed to understand and respond to human emotions and queries effectively."
+    },
+    {
+        "questions": ["tell me a joke", "make me laugh", "say something funny"],
+        "answer": "Why did the web developer walk out of the restaurant? Because of the table layout!"
+    },
+    {
+        "questions": ["what can you do", "help me", "show features", "commands"],
+        "answer": "I can answer questions about SSMRV college, explain AI concepts, provide tech support, and log your queries into a database for analysis."
+    },
+    {
+        "questions": ["what is machine learning", "explain ml", "how do machines learn"],
+        "answer": "Machine Learning is a subset of AI that allows systems to learn from data and improve from experience without being explicitly programmed."
+    },
+    {
+        "questions": ["what is flask", "why use flask", "python web framework"],
+        "answer": "Flask is a lightweight WSGI web application framework in Python. It is designed to make getting started quick and easy, with the ability to scale up to complex applications."
+    },
+    {
+        "questions": ["what is bert", "sentence transformers model"],
+        "answer": "I use a BERT-based model (MiniLM). BERT stands for Bidirectional Encoder Representations from Transformers. It helps me understand the context of a word based on all of its surroundings."
+    },
+    {
+        "questions": ["difference between ai and chatbot", "is every chatbot ai"],
+        "answer": "Standard chatbots use rules (if-else). AI assistants like QuickQuery use Natural Language Processing to understand intent, making them much more flexible and 'human-like'."
+    },
+    {
+        "questions": ["how to get to the lab", "where is the computer lab"],
+        "answer": "The Computer Applications labs are located in the BCA department wing. Please ensure you have your ID card and follow the lab safety protocols."
+    },
+    {
+        "questions": ["who is the principal", "head of the institution"],
+        "answer": "SSMRV College is led by our respected Principal, who ensures academic excellence across all departments including Computer Applications."
+    },
+    {
+        "questions": ["placement cell", "job opportunities", "campus interview"],
+        "answer": "SSMRV has a dedicated placement cell that trains students for interviews and brings top tech companies like Infosys, Wipro, and TCS to our campus."
+    },
+    {
+        "questions": ["exam queries", "internal marks", "attendance"],
+        "answer": "For queries regarding internal marks or attendance, please contact your respective subject coordinators or visit the departmental notice board."
+    },
+    {
+        "questions": ["is my data safe", "privacy", "where is the data stored"],
+        "answer": "Your queries are logged locally in a secure SQLite database (`quickquery_logs.db`) for administrative review and are not shared with external third parties."
+    },
+    {
+        "questions": ["can you work offline", "internet requirement"],
+        "answer": "Once my AI model is downloaded, I can perform semantic analysis offline. However, I need a local server (Flask) to be active to process your requests."
+    },
+    { "questions": ["hi", "hello", "hey", "good morning"], "answer": "Hello! I am QuickQuery AI. How can I help you today?" },
+    { "questions": ["what is your name", "who are you"], "answer": "I am QuickQuery, a smart AI assistant developed for the BCA final year project." },
+    { "questions": ["who developed you", "creator"], "answer": "I was developed by Akshay Kumar and Ujjval DR from SSMRV College." },
+
+    { "questions": ["what is artificial intelligence", "define ai"], "answer": "AI is the simulation of human intelligence by machines, especially computer systems, to perform tasks like learning and problem-solving." },
+    { "questions": ["what is machine learning", "ml definition"], "answer": "Machine Learning is a subset of AI that allows computers to learn from data without being explicitly programmed." },
+    { "questions": ["what is python", "why use python"], "answer": "Python is a high-level, interpreted programming language known for its readability and vast libraries, making it perfect for AI and Web Development." },
+    { "questions": ["what is a database", "sql vs nosql"], "answer": "A database is an organized collection of data. SQL databases are relational (tables), while NoSQL are non-relational (document-based)." },
+    { "questions": ["what is cloud computing", "the cloud"], "answer": "Cloud computing is the on-demand delivery of computing power, database storage, and applications over the internet." },
+    { "questions": ["what is cybersecurity", "protect data"], "answer": "Cybersecurity is the practice of protecting systems, networks, and programs from digital attacks." },
+    { "questions": ["what is blockchain", "crypto tech"], "answer": "Blockchain is a shared, immutable ledger that facilitates the process of recording transactions and tracking assets in a network." },
+    { "questions": ["what is the internet of things", "iot"], "answer": "IoT refers to the network of physical objects embedded with sensors and software to connect and exchange data with other devices." },
+
+    { "questions": ["why is the sky blue", "color of sky"], "answer": "The sky is blue because of Rayleigh scattering. Short-wavelength blue light is scattered more than other colors by the atmosphere." },
+    { "questions": ["what is photosynthesis", "how plants eat"], "answer": "Photosynthesis is the process used by plants to convert light energy into chemical energy to fuel their activities." },
+    { "questions": ["distance to the moon", "how far is moon"], "answer": "The average distance from the Earth to the Moon is about 384,400 kilometers." },
+    { "questions": ["what is gravity", "newton law"], "answer": "Gravity is a fundamental force of nature that attracts two bodies toward each other based on their mass." },
+    { "questions": ["largest planet", "jupiter"], "answer": "Jupiter is the largest planet in our solar system, with a mass more than twice that of all the other planets combined." },
+    { "questions": ["what is an atom", "protons and electrons"], "answer": "An atom is the smallest unit of ordinary matter that forms a chemical element." },
+
+    { "questions": ["capital of india", "delhi"], "answer": "New Delhi is the capital of India and its political hub." },
+    { "questions": ["tallest mountain", "everest"], "answer": "Mount Everest is the Earth's highest mountain above sea level, located in the Himalayas." },
+    { "questions": ["longest river", "nile or amazon"], "answer": "The Nile is traditionally considered the longest river in the world, though some studies suggest the Amazon is longer." },
+    { "questions": ["largest ocean", "pacific"], "answer": "The Pacific Ocean is the largest and deepest of Earth's oceanic divisions." },
+    { "questions": ["how many continents", "list continents"], "answer": "There are seven continents: Asia, Africa, North America, South America, Antarctica, Europe, and Australia." },
+
+    { "questions": ["who discovered india", "vasco da gama"], "answer": "Vasco da Gama, a Portuguese explorer, was the first European to reach India by sea in 1498." },
+    { "questions": ["who was mahatma gandhi", "father of nation"], "answer": "Mahatma Gandhi was an Indian lawyer and anti-colonial nationalist who led the successful campaign for India's independence using non-violent resistance." },
+    { "questions": ["when did world war 2 end", "ww2 end date"], "answer": "World War II officially ended on September 2, 1945." },
+    { "questions": ["who built the taj mahal", "shah jahan"], "answer": "The Taj Mahal was commissioned by the Mughal emperor Shah Jahan in memory of his favorite wife, Mumtaz Mahal." },
+
+    { "questions": ["how to be productive", "time management"], "answer": "To be productive, prioritize tasks using a To-Do list, use the Pomodoro technique, and minimize distractions." },
+    { "questions": ["importance of exercise", "health tips"], "answer": "Regular exercise improves physical health, boosts mood, and reduces the risk of chronic diseases." },
+    { "questions": ["how to learn coding", "start programming"], "answer": "Start by choosing a beginner-friendly language like Python, practice daily on sites like LeetCode, and build small projects." },
+    { "questions": ["how many hours of sleep", "sleep cycle"], "answer": "Most adults need 7 to 9 hours of quality sleep per night for optimal health and brain function." },
+
+    { "questions": ["tell me a joke", "humor"], "answer": "Why did the computer go to the doctor? Because it had a virus!" },
+    { "questions": ["meaning of life", "42"], "answer": "According to 'The Hitchhiker's Guide to the Galaxy,' the answer is 42. But philosophically, it is what you make of it!" },
+    { "questions": ["who is the prime minister of india", "pm name"], "answer": "As of current records, Shri Narendra Modi is the Prime Minister of India." },
+    { "questions": ["current weather", "weather report"], "answer": "I am a local AI model and do not have live GPS access, but you can check your local forecast on Google or weather apps." },
+    { "questions": ["thank you", "thanks"], "answer": "You're very welcome! I'm here if you need anything else." },
+    { "questions": ["bye", "goodbye"], "answer": "Goodbye! It was a pleasure assisting you. Have a great day!" }
+]
+

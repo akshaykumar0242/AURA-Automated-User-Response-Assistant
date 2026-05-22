@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+quickquery_logs.db
+venv/
+.env
